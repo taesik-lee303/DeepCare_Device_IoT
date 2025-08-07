@@ -1,0 +1,33 @@
+{
+  "conversation": {
+    "stt_timeout": 10,
+    "stt_language": "ko-KR",
+    "server_url": "http://your-ai-server.com/api",
+    "server_timeout": 30,
+    "api_key": null,
+    "tts_rate": 150,
+    "tts_volume": 0.8,
+    "auto_continue": true,
+    "max_conversation_turns": 10,
+    "conversation_timeout": 300
+  },
+  "audio": {
+    "input_device_index": null,
+    "output_device_index": null,
+    "sample_rate": 16000,
+    "channels": 1,
+    "chunk_size": 1024
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "conversation.log",
+    "max_size_mb": 10,
+    "backup_count": 5
+  },
+  "triggers": {
+    "pico_uart_enabled": true,
+    "manual_trigger_enabled": true,
+    "keyword_trigger_enabled": false,
+    "keywords": ["헬로", "안녕"]
+  }
+}
